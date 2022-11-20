@@ -1,16 +1,16 @@
 # Wiki plan
 
-##Geting started :
+## Geting started :
 - [Starting using EasySave]()
 
-##Usage :
+## Usage :
 - [Save process]()
 - [Change language]()
 - [Add language]()
 - [Logs file usage]()
 - [Progression file usage]()
 
-##EasySave V1:
+## EasySave V1:
 The first version has been released. Before downloading it or even before looking at the code, we advise you to read the documents we wrote. In these documents, you will find:
 
 - [EasySave_V1_Release_Note.pdf]()
